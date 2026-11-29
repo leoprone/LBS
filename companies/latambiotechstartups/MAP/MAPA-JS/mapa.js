@@ -21,7 +21,7 @@ let jsonData = [];
 
 // fetch que se dispara sin requerir acción del usuario sobre un botón
 
-fetch("mapa copy.json")
+fetch("mapa_actualizado.json")
   .then(response => response.json())
   .then(data => {
     jsonData = data;
