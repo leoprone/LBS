@@ -41,6 +41,24 @@ main{
     
 }
 
+.author{
+  
+  margin-bottom: -25px; 
+  color: black;
+  transition: .2s linear;
+}
+
+
+body.dark-mode .author{
+ 
+   color: rgb(189, 188, 188);
+}
+
+.author:hover, body.dark-mode .author:hover{
+  transition: .3s linear;
+  color: var(--btn-celeste-color);
+}
+
 
 .first-container{
   position: fixed;
