@@ -19,7 +19,7 @@
 
 
 
-body{
+body, body.dark-mode{
 
    overflow-x: hidden;
    
