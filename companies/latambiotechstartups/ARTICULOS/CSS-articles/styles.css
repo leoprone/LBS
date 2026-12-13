@@ -123,6 +123,11 @@ h1{
 
 }
 
+.startup__name{
+  font-size: 1rem;
+
+}
+
 @keyframes Animation-nube1{
   0%{
      transform: rotate(5deg) translateY(20px) translateX(0px);
