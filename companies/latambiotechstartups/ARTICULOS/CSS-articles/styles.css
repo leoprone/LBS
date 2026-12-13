@@ -406,6 +406,124 @@ body.dark-mode .disclaimer>*{
 }
 
 
+
+
+
+
+
+ 
+
+      @keyframes Animation-bubble5{
+              0%{
+                transform: translateX(-1000%) translateY(-100%);
+            }
+            100%{
+                transform: translateX(1500%) translateY(300%);
+            }
+        }
+
+      @keyframes Animation-bubble3{
+              0%{
+                transform: translateX(-1000%) translateY(250%);
+            }
+            100%{
+                transform: translateX(1500%) translateY(-180%);
+            }
+        }
+
+
+
+        @keyframes Animation-bubble2{
+              0%{
+                transform: translateX(-600%) translateY(0%);
+            }
+            100%{
+                transform: translateX(600%) translateY(200%);
+            }
+        }
+
+          @keyframes Animation-bubble1{
+              0%{
+                transform: translateX(-1000%) translateY(0%);
+            }
+            100%{
+                transform: translateX(1500%) translateY(-280%);
+            }
+        }
+
+        .hero{
+          position: fixed;
+          top: 600px;
+          z-index: -10;
+        }
+
+       
+        .bubble1, .bubble2, .bubble3, .bubble4, .bubble5, .bubble6{
+          
+            border-radius: 50%;
+            position: absolute;
+            display: flex;
+            justify-content: center;
+            bottom: 370px;
+            color: white;
+            background-color: transparent;
+           z-index: -1;
+               }
+
+    
+
+
+        .bubble1, .bubble5{
+            width: 100px;
+            height: 100px;
+            left: 300px; 
+            box-shadow: inset 0 0 1.8rem rgba(118, 99, 88, 0.5);
+    
+            animation: Animation-bubble1 15s linear infinite;
+        }
+
+        .bubble2, .bubble4{
+            width: 400px;
+            height: 400px;
+              bottom: 400px;
+            left: 500px;
+            box-shadow: inset 0 0 4.5rem rgba(154, 131, 115, 0.979), inset 0 0 3rem rgb(131, 95, 60);
+            animation: Animation-bubble2 9s linear infinite;
+        }
+
+
+        .bubble3, .bubble6{
+            width: 200px;
+            height: 200px;
+              
+            left: 400px;
+            box-shadow: inset 0 0 2.5rem rgba(172, 134, 107, 0.626);
+            animation: Animation-bubble3 13s linear infinite;
+        }
+
+        .bubble4{
+             animation: Animation-bubble3 19s linear infinite;
+        }
+
+        .bubble5{
+         
+             animation: Animation-bubble5 13s linear infinite;
+        }
+
+        .bubble6{
+         
+             animation: Animation-bubble2 7s linear infinite;
+        }
+
+
+
+
+
+
+
+
+
+
 @media screen and (min-width: 468px){
 
   
